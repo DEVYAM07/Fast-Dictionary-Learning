@@ -61,26 +61,27 @@ Both algorithms were benchmarked across four datasets spanning 3-D land, 3-D mar
 Fast-Dictionary-Learning/
 ├── Dictionary-learning.ipynb   # Core implementation of K-SVD, SGK, OMP, and benchmarking experiments
 └── README.md
+```
 
-Running the Notebook
-Clone the repository:
+### Running the Notebook
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/DEVYAM07/Fast-Dictionary-Learning.git
+   cd Fast-Dictionary-Learning
+   ```
+2. Install the core Python dependencies:
+   ```bash
+   pip install numpy scipy matplotlib jupyter
+   ```
+3. Launch Jupyter Notebook or open `Dictionary-learning.ipynb` directly in VS Code to run the experiments.
 
-Bash
-git clone [https://github.com/DEVYAM07/Fast-Dictionary-Learning.git](https://github.com/DEVYAM07/Fast-Dictionary-Learning.git)
-cd Fast-Dictionary-Learning
-Install the core Python dependencies:
+---
 
-Bash
-pip install numpy scipy matplotlib jupyter
-Launch Jupyter Notebook or open Dictionary-learning.ipynb directly in VS Code to run the experiments.
+## References & Acknowledgements
 
-References & Acknowledgements
-Chen, Y. (2020). Fast dictionary learning for noise attenuation of multidimensional seismic data. Geophysical Journal International, 222(3), 1717–1727.
+- **Chen, Y. (2020).** *Fast dictionary learning for noise attenuation of multidimensional seismic data.* Geophysical Journal International, 222(3), 1717–1727.
+- **Aharon, M., Elad, M., & Bruckstein, A. (2006).** *K-SVD: An algorithm for designing overcomplete dictionaries for sparse representation.* IEEE Transactions on Signal Processing, 54(11), 4311–4322.
+- **Sahoo, S. K., & Makur, A. (2013).** *Signal recovery from random measurements via extended orthogonal matching pursuit and sequential generalized K-means.* IEEE Transactions on Signal Processing, 61(24), 6380–6390.
+- **Chen, Y., & Fomel, S. (2015).** *Random noise attenuation using local signal-and-noise orthogonalization.* Geophysics, 80(6), WD1–WD9.
 
-Aharon, M., Elad, M., & Bruckstein, A. (2006). K-SVD: An algorithm for designing overcomplete dictionaries for sparse representation. IEEE Transactions on Signal Processing, 54(11), 4311–4322.
-
-Sahoo, S. K., & Makur, A. (2013). Signal recovery from random measurements via extended orthogonal matching pursuit and sequential generalized K-means. IEEE Transactions on Signal Processing, 61(24), 6380–6390.
-
-Chen, Y., & Fomel, S. (2015). Random noise attenuation using local signal-and-noise orthogonalization. Geophysics, 80(6), WD1–WD9.
-
-Special thanks to Prof. S. Padhy (Department of Earth Sciences, IIT Roorkee) for guidance throughout this study.
+Special thanks to **Prof. S. Padhy** (Department of Earth Sciences, IIT Roorkee) for guidance throughout this study.
